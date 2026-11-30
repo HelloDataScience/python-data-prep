@@ -217,3 +217,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .DS_Store
+
+# 로컬 작업 폴더 (저장소에 올리지 않음)
+code_bonus/
+data_bonus
+resources/
+warehouse/
+
+# 강의안 PDF (원본은 올리지 않고 샘플만 올림)
+note/*
+!note/sample_*.pdf
